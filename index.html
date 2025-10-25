@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="form-box">
+   
+     <h1>Personal Data Form</h1>
+        
+
+          <input type="text" name="name" id="name" placeholder="Enter your name"/>
+        
+          <input type="number" name="age" id="age" placeholder="Enter your age " />
+
+         <input type="text" name="email" id="email" placeholder="Enter your email"/>
+        
+          <input type="number" name="id" id="rollNo"  placeholder="Enter your rollNo "/>
+
+          <input type="datetime-local" name="date" id="date"  placeholder="Enter your Addmission date " />
+      
+          <input type="text" name="batch" id="batch"  placeholder="Enter your batch name " />
+
+       <div class="button-group">
+        <button onclick="addData()" >Add Data</button>
+    
+        <button onclick="showKeys()">Show Keys</button>
+  
+        <button onclick="showValues()">Show Values</button></div>
+
+
+        <div id="output"></div>
+    
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
